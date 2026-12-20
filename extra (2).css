@@ -1,0 +1,32 @@
+/* ── تعديلات عربية + عناصر الموقع ─────────────────────────────────── */
+.qb-qtext, .qb-choice-text { direction: rtl; text-align: right; unicode-bidi: isolate; }
+.qb { --credit-font: "IBM Plex Sans Arabic", ui-sans-serif, system-ui, sans-serif; }
+.qb-credit { font-style: italic; font-size: 14px; letter-spacing: .02em; opacity: .85; }
+
+.tz-sec { display: grid; gap: 8px; }
+.tz-sec-row { display: flex; align-items: center; gap: 10px; padding: 11px 12px; border-radius: 14px; border: 1px solid var(--line); background: var(--card); cursor: pointer; text-align: start; color: var(--ink); transition: transform .15s ease, border-color .15s ease; font: inherit; width: 100%; }
+.tz-sec-row:hover { transform: translateY(-1px); border-color: var(--accent); }
+.tz-sec-no { flex: 0 0 auto; min-width: 42px; text-align: center; font-size: 11.5px; font-weight: 700; padding: 3px 7px; border-radius: 8px; background: rgba(109,63,242,.12); color: var(--accent); }
+.tz-sec-name { flex: 1 1 auto; font-size: 14px; font-weight: 600; line-height: 1.5; }
+.tz-sec-cnt { flex: 0 0 auto; font-size: 11.5px; font-weight: 700; color: var(--ink-3); }
+.tz-sec-cnt.is-done { color: var(--good); }
+
+.tz-trick { border: 1px solid var(--line); border-radius: 16px; background: var(--card); padding: 14px 15px; box-shadow: var(--shadow); }
+.tz-trick + .tz-trick { margin-top: 10px; }
+.tz-trick-t { margin: 0 0 8px; font-size: 15px; font-weight: 700; }
+.tz-trick-l { margin: 0 0 6px; font-size: 13.5px; color: var(--ink-2); line-height: 1.75; }
+.tz-trick-l b { color: var(--ink); }
+.tz-trick-h { margin: 8px 0 0; padding: 10px 12px; border-radius: 12px; background: var(--soft); border: 1px solid var(--line); font-size: 13.5px; line-height: 1.75; }
+.tz-trick-ex { margin: 8px 0 0; font-size: 12.5px; color: var(--ink-3); line-height: 1.7; }
+
+.tz-empty { padding: 24px; text-align: center; color: var(--ink-3); font-size: 14px; }
+.tz-home-stats { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0 4px; }
+.tz-stat { flex: 1 1 120px; border: 1px solid var(--line); border-radius: 14px; background: var(--soft); padding: 10px 12px; text-align: center; }
+.tz-stat b { display: block; font-size: 20px; font-weight: 700; color: var(--accent); }
+.tz-stat span { font-size: 11.5px; color: var(--ink-3); }
+@media (max-width: 430px) { .tz-stat b { font-size: 18px; } .tz-sec-name { font-size: 13px; } }
+
+@media (max-width: 480px) {
+  .qb-subject { padding-top: 14px; }
+  .qb-subject-pct { position: static; display: inline-block; margin-bottom: 6px; }
+}
